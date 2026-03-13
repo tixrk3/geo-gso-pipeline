@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-03-13T09:25:00Z",
+  "pipeline_version": "1.0.0",
+  "total_articles": 2,
+  "total_errors": 0,
+  "scores": [
+    {
+      "slug": "how-to-choose-the-best-crm-for-smbs-in-2026",
+      "topic": "How to choose the best CRM for SMBs",
+      "language": "en",
+      "score": 100,
+      "warnings_count": 0
+    },
+    {
+      "slug": "meilleures-proteines-whey-en-2026-le-guide-expert-complet",
+      "topic": "Meilleures protéines whey en 2026",
+      "language": "fr",
+      "score": 100,
+      "warnings_count": 0
+    }
+  ],
+  "average_score": 100.0,
+  "duplicates_detected": 0,
+  "flagged_pairs": [],
+  "similarity_matrix": {
+    "slugs": [
+      "how-to-choose-the-best-crm-for-smbs-in-2026",
+      "meilleures-proteines-whey-en-2026-le-guide-expert-complet"
+    ],
+    "matrix": [
+      [
+        1.0,
+        0.028
+      ],
+      [
+        0.028,
+        1.0
+      ]
+    ]
+  },
+  "errors": []
+}
